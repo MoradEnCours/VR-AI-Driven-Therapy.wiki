@@ -1,1 +1,3 @@
-.
+.## Weekly Diary
+* Week 1
+* Week 2
