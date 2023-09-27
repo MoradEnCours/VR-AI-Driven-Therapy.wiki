@@ -13,6 +13,7 @@
 * Is there a way to use virtual desktop, for instance connecting the VR headset from the university to a home PC which can run Unity better?
 
 ### Meeting Notes
+* It's okay to use premade assets that have been readily made available
 * Regarding connecting via a virtual desktop, if it doesn't work then two alternatives are: using a more capable computer on campus or separating the VR development from the API workflow
 * Review the literature further to narrow appreciate the research landscape on the topic better, which in turn will help to write a more compelling analysis !
 * Don't be shy to start drafting the analysis !
