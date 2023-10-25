@@ -8,4 +8,4 @@ Main priority mentioned below.
 Currently one blocker related to an error which came up after importing the Oculus voice SDK. I'm currently troubleshooting the issue.
 
 ## Meeting Notes
-_[To do]_
+There was no meeting.
