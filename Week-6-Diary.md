@@ -12,4 +12,6 @@
 None.
 
 ## Meeting Notes
-[To do]
+* It's worth looking at the course Moodle to view the ethical approval process (as it can take several weeks)
+* The first feedback loop seems good - make sure to document it and (hopefully) bring it to test next time !
+* Later on, ElevenLabs integration sounds good
