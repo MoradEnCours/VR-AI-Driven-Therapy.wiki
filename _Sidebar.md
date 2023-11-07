@@ -5,4 +5,5 @@ Weekly Diary
 * [Week 4](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-4-Diary)
 * [Week 5](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-5-Diary)
 * [Week 6](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-6-Diary)
-
+* [Week 6](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-7-Diary)
+* [Week 6](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-8-Diary)
