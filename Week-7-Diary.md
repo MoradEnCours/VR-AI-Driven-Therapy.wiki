@@ -2,7 +2,7 @@
 * Still working on the literature search
 
 ## Next Steps
-* To continue working on the literaturesearch
+* To continue working on the literature search
 
 ## Questions or Blockers
 None.
