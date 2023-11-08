@@ -13,6 +13,7 @@
 * Slightly confused about the course pages: recently saw the level 4 IP page and that's different to my level 5 IP page because it mentions using a time-log found on the Moodle, which mine didn't mention?
 * Also, the dissertation template for my project look different based on some recently provided examples from previous years that were added to the level 5 IP page?
 * Actually since viewing the level 4 IP page I have started to feel confused about the differences in general and in case I might be missing some important information? [Check with Derek; the time-log is fine on Github]
+* It's a good idea to save media footage of the work to later include images or video links in the dissertation
 
 ## Meeting Notes
 * Really appreciative that Mathieu was very helpful and relaxed while I tried to explain the issues encountered
