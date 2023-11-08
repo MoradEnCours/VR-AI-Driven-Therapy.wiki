@@ -1,9 +1,9 @@
 ## Progress So Far
-* Literature search finally done (for now !)
+* Literature search done (for now !)
 
 ## Next Steps
 * Try out the first prototype? If so, then:
-* |- Go through the ethical approval process Mathieu mentioned of ()
+* |- Go through the ethical approval process Mathieu mentioned of
 * |- Bring the Quest 2 somehow to demonstrate the project in its current state
 * |- If it looks good, greenlight to try out the first prototype
 
