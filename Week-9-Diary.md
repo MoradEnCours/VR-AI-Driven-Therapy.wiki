@@ -8,7 +8,7 @@
 * [Just out of curiosity but also looked at Nvidia Omniverse due to interest in what character rigging is like]
 
 ## Next Steps
-* Refine the project and make sure it can run and perform as expected
+* Refine the project and make sure it can run and perform as expected as the API sometimes bugs out (no response after trancription for example)
 * Start looking into getting ethical approval
 * Review literature notes and research questions
 * Start considering experimental design and what data to capture
