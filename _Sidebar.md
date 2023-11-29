@@ -8,3 +8,5 @@ Weekly Diary
 * [Week 7](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-7-Diary)
 * [Week 8](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-8-Diary)
 * [Week 9](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-9-Diary)
+* [Week 10](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-10-Diary)
+* [Week 11](https://github.com/MoradEnCours/VR-AI-Driven-Therapy/wiki/Week-11-Diary)
